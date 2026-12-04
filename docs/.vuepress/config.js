@@ -14,7 +14,7 @@ module.exports = {
     authorAvatar: '/avatar.png',
     sidebar: 'auto',
     sidebarDepth: 2,
-    mode: null, // 显示切换明暗风格按钮，null: 隐藏, true: 显示
+    mode: null, // null：隐藏切换按钮并固定亮色；'light' / 'dark' / 'auto' 会显示切换按钮
     showSiteName: false, // 显示或隐藏左上角的网站名称
     showFooterThemeLink: false, // 显示或隐藏底部主题的链接
     nav: [

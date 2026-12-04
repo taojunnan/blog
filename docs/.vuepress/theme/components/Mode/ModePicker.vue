@@ -30,10 +30,19 @@ export default {
   },
 
   mounted () {
-    const mode = localStorage.getItem('mode')
+    const stored = localStorage.getItem('mode')
     const { mode: customizeMode } = this.$themeConfig
-    this.currentMode = mode === null ? customizeMode === undefined ? 'auto' : customizeMode : mode
-    activateMode(this.currentMode)
+    if (customizeMode === null) {
+      this.currentMode = 'light'
+      activateMode('light')
+      return
+    }
+    this.currentMode = stored === null ? (customizeMode === undefined ? 'auto' : customizeMode) : stored
+    if (this.currentMode === 'auto') {
+      setMode()
+    } else {
+      activateMode(this.currentMode)
+    }
   },
 
   methods: {
