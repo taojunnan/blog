@@ -1,7 +1,7 @@
 module.exports = {
   title: '世外陶源',
   description: 'Yesterday is history，Tomorrow is a mystery，Today is a gift',
-  base: '/blog/',
+  base: '/',
   port: '5578',
   theme: 'reco',
   head: [

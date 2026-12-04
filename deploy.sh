@@ -16,7 +16,8 @@ git init
 git add -A
 git commit -m 'deploy'
 
-# 发布到 https://taojunnan.github.io/blog/
-git push -f git@github.com:taojunnan/blog.git HEAD:gh-pages
+# 发布到 https://taojunnan.github.io
+# 不写入 CNAME，否则 GitHub Pages 会跳到当前打不开的自定义域名
+git push -f git@github.com:taojunnan/taojunnan.github.io.git HEAD:master
 
 cd -
