@@ -32,11 +32,11 @@ module.exports = {
         text: '标签'
       }
     },
-    valineConfig: {
-      appId: 'iUwNTL34H1OX7b4OOVjh4EVk-gzGzoHsz',
-      appKey: 'EVUnmqjTtL5S5nP9TBmdsA0Y',
-      visitor: true, // 访问量开启/关闭
-      placeholder: '我要发表看法'
+    giscusConfig: {
+      repo: 'taojunnan/blog',
+      repoId: 'MDEwOlJlcG9zaXRvcnkyNTA1Mzk2ODE=',
+      category: 'Announcements',
+      categoryId: ''
     },
     lastUpdated: '最后编辑'
   },

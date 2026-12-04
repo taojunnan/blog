@@ -36,7 +36,7 @@
           <slot></slot>
           <ModuleTransition delay=".48">
             <div v-show="recoShowModule">
-              <Comments :isShowComments="shouldShowComments"/>
+              <Giscus :isShowComments="shouldShowComments"/>
             </div>
           </ModuleTransition>
         </div>
@@ -70,7 +70,7 @@
           <div v-else>
             <slot></slot>
             <div v-show="recoShowModule">
-              <Comments :isShowComments="shouldShowComments"/>
+              <Giscus :isShowComments="shouldShowComments"/>
             </div>
           </div>
         </div>
@@ -87,11 +87,12 @@ import Password from '@theme/components/Password'
 import { setTimeout } from 'timers'
 import ModuleTransition from '@theme/components/ModuleTransition'
 import moduleTransitonMixin from '@theme/mixins/moduleTransiton'
+import Giscus from '@theme/components/Giscus'
 
 export default {
   mixins: [moduleTransitonMixin],
 
-  components: { Sidebar, Navbar, Password, ModuleTransition },
+  components: { Sidebar, Navbar, Password, ModuleTransition, Giscus },
 
   props: {
     sidebar: {
