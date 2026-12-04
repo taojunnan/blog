@@ -3,7 +3,7 @@
 > 谢谢你在茫茫大海中发现我这一叶小舟
 ## 在线访问
 
-[https://taojunnan.com](https://taojunnan.com)
+[https://taojunnan.github.io/blog/](https://taojunnan.github.io/blog/)
 
 ## 介绍
 
