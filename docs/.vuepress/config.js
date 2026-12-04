@@ -35,8 +35,8 @@ module.exports = {
     giscusConfig: {
       repo: 'taojunnan/blog',
       repoId: 'MDEwOlJlcG9zaXRvcnkyNTA1Mzk2ODE=',
-      category: 'Announcements',
-      categoryId: ''
+      category: 'General',
+      categoryId: 'DIC_kwDODu7uoc4DMogi'
     },
     lastUpdated: '最后编辑'
   },
